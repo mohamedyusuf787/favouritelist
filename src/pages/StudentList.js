@@ -18,7 +18,7 @@ function StudentList() {
 
       {/* Add New Student */}
       <div className="add-box">
-        <input
+        <input className="input-box"
           type="text"
           placeholder="Enter student name"
           value={name}
@@ -30,7 +30,7 @@ function StudentList() {
       {students.map((student) => (
         <div key={student.id} className="card">
           <span>{student.name}</span>
-          <button onClick={() => addToFavourite(student)}>
+          <button className="btn-fav" onClick={() => addToFavourite(student)}>
             Add to Favourite
           </button>
         </div>

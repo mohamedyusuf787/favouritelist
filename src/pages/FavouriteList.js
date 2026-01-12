@@ -10,13 +10,13 @@ function FavouriteList() {
       <h2>Favourite Students</h2>
 
       {favourites.length === 0 && (
-        <p className="empty">No favourite students added yet</p>
+        <p className="empty-msg">No favourite students added yet</p>
       )}
 
       {favourites.map((student) => (
         <div key={student.id} className="card">
           <span>{student.name}</span>
-          <button onClick={() => removeFromFavourite(student.id)}>
+          <button className="btn-remove" onClick={() => removeFromFavourite(student.id)}>
             Remove
           </button>
         </div>
